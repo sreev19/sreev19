@@ -10,7 +10,7 @@ Turning data into insights and AI concepts into working applications.
 </p>
 
 <p align="center">
-  <a href="https://sreev.netlify.app">
+  <a href="https://sreev.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://github.com/sreev19">
@@ -145,7 +145,7 @@ Accessibility Insights and Color Contrast Analyzer.
 
 ## Let's Connect
 
-- Portfolio: [sreev.vercek.app](https://sreev.vercel.app)
+- Portfolio: [sreev.vercel.app](https://sreev.vercel.app)
 - GitHub: [sreev19](https://github.com/sreev19)
 
 Open to internship opportunities, collaborative
